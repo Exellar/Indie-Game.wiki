@@ -1,0 +1,1 @@
+Here we record all information about any features we want in-game, including what menus should look like etc. 
