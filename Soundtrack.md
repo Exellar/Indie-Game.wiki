@@ -1,0 +1,1 @@
+- Jimmy, if you like, you can post any ideas that you may have concerning your audio in here where everyone can see them.
