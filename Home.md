@@ -5,3 +5,5 @@ This is the wiki page for our Indie Game. This can be used to plan out every ste
 [[Soundtrack Page|Soundtrack]]
 
 [[In-Game Page|In-Game]]
+
+[[Schedule|Schedule]]
